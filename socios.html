@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hacete Socio | Old Christians Colonia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="/old-christians-colonia/assets/image-349169dc-96ed-4921-9552-90a4ac6fb471.png" />
+  <script type="module" crossorigin src="/old-christians-colonia/assets/socios-DRultMIG.js"></script>
+  <link rel="modulepreload" crossorigin href="/old-christians-colonia/assets/main-CDev6iLs.js">
+  <link rel="stylesheet" crossorigin href="/old-christians-colonia/assets/main-BxPcVxbR.css">
+</head>
+<body>
+  <div id="app-header"></div>
+
+  <section class="page-hero">
+    <div class="container page-hero__content">
+      <h1 class="page-hero__title">Hacete Socio</h1>
+      <p class="page-hero__subtitle">Sumate al club y accedé a beneficios exclusivos. Con un trébol negro en el corazón, formá parte de la familia Old Christians.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="plans-grid" style="margin-bottom:4rem;">
+        <div class="plan-card">
+          <div class="plan-card__name">Socio Básico</div>
+          <div class="plan-card__price">$350<small>/mes</small></div>
+          <ul class="plan-card__features">
+            <li>Acceso a partidos locales</li>
+            <li>Descuento 10% tienda del club</li>
+            <li>Newsletter mensual</li>
+            <li>Carnet digital de socio</li>
+          </ul>
+          <a href="#formulario" class="btn btn--dark" style="width:100%;justify-content:center;">Elegir plan</a>
+        </div>
+        <div class="plan-card plan-card--featured">
+          <div class="plan-card__name">Socio Activo</div>
+          <div class="plan-card__price">$550<small>/mes</small></div>
+          <ul class="plan-card__features">
+            <li>Todo lo del plan Básico</li>
+            <li>Entrada libre a todos los partidos</li>
+            <li>Prioridad escuelita (hijos)</li>
+            <li>Sorteos y eventos exclusivos</li>
+            <li>Descuento 20% tienda del club</li>
+          </ul>
+          <a href="#formulario" class="btn btn--primary" style="width:100%;justify-content:center;">Elegir plan</a>
+        </div>
+        <div class="plan-card">
+          <div class="plan-card__name">Socio Vitalicio</div>
+          <div class="plan-card__price">$8.000<small> único</small></div>
+          <ul class="plan-card__features">
+            <li>Membresía de por vida</li>
+            <li>Todos los beneficios Activos</li>
+            <li>Reconocimiento en el club</li>
+            <li>Invitación eventos institucionales</li>
+          </ul>
+          <a href="#formulario" class="btn btn--dark" style="width:100%;justify-content:center;">Elegir plan</a>
+        </div>
+      </div>
+
+      <div class="form-layout" id="formulario">
+        <div class="form-card">
+          <h3>Formulario de inscripción</h3>
+          <p>Completá tus datos para asociarte. Te contactaremos para confirmar tu membresía.</p>
+          <form data-prototype>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Juan" />
+              </div>
+              <div class="form-group">
+                <label for="apellido">Apellido *</label>
+                <input type="text" id="apellido" name="apellido" required placeholder="Pérez" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="ci">Cédula de identidad *</label>
+                <input type="text" id="ci" name="ci" required placeholder="1.234.567-8" />
+              </div>
+              <div class="form-group">
+                <label for="nacimiento">Fecha de nacimiento</label>
+                <input type="date" id="nacimiento" name="nacimiento" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required placeholder="tu@email.com" />
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono *</label>
+                <input type="tel" id="telefono" name="telefono" required placeholder="099 123 456" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="direccion">Dirección</label>
+              <input type="text" id="direccion" name="direccion" placeholder="Calle, número, barrio" />
+            </div>
+            <div class="form-group">
+              <label for="plan">Plan de membresía *</label>
+              <select id="plan" name="plan" required>
+                <option value="">Seleccioná un plan</option>
+                <option value="basico">Socio Básico — $350/mes</option>
+                <option value="activo">Socio Activo — $550/mes</option>
+                <option value="vitalicio">Socio Vitalicio — $8.000 único</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="motivo">¿Por qué querés ser socio?</label>
+              <textarea id="motivo" name="motivo" rows="3" placeholder="Contanos tu vínculo con el club..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;margin-top:0.5rem;">
+              Enviar solicitud
+            </button>
+          </form>
+        </div>
+
+        <aside class="form-sidebar">
+          <h4>Beneficios de ser socio</h4>
+          <ul>
+            <li>Acceso a partidos de futsal</li>
+            <li>Descuentos en indumentaria</li>
+            <li>Prioridad en escuelita</li>
+            <li>Participación en sorteos</li>
+            <li>Comunidad y eventos sociales</li>
+            <li>Apoyo al club de barrio</li>
+          </ul>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.6);">Los valores son referenciales para el prototipo. La comisión directiva definirá los montos finales.</p>
+          <div class="price-tag">
+            <div class="price-tag__amount">$550</div>
+            <div class="price-tag__period">Plan recomendado / mes</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div id="app-footer"></div>
+
+</body>
+</html>

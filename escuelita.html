@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Escuelita | Old Christians Colonia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="/old-christians-colonia/assets/image-349169dc-96ed-4921-9552-90a4ac6fb471.png" />
+  <script type="module" crossorigin src="/old-christians-colonia/assets/escuelita-DklM-sV7.js"></script>
+  <link rel="modulepreload" crossorigin href="/old-christians-colonia/assets/main-CDev6iLs.js">
+  <link rel="stylesheet" crossorigin href="/old-christians-colonia/assets/main-BxPcVxbR.css">
+</head>
+<body>
+  <div id="app-header"></div>
+
+  <section class="page-hero">
+    <div class="container page-hero__content">
+      <h1 class="page-hero__title">Escuelita de Futsal</h1>
+      <p class="page-hero__subtitle">Formación deportiva para chicos y chicas de 5 a 14 años. Valores, diversión y pasión por el fútbol sala.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="two-col" style="margin-bottom:4rem;">
+        <img src="/old-christians-colonia/assets/705692911_18178997074402584_61018034074716198_n-c91ed921-33c0-4c09-8a40-a24ffa0dba83.png" alt="Escuelita Old Christians" style="border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);" />
+        <div>
+          <h2 class="section__title" style="margin-bottom:1rem;">¿Qué ofrecemos?</h2>
+          <p style="color:var(--gray-600);margin-bottom:1.5rem;">La escuelita de Old Christians es el punto de partida para miles de colonenses que sueñan con jugar futsal. Entrenamientos técnicos, trabajo en equipo y un ambiente familiar.</p>
+          <ul style="display:flex;flex-direction:column;gap:0.75rem;">
+            <li style="display:flex;align-items:center;gap:0.75rem;font-size:0.95rem;">
+              <span style="width:32px;height:32px;background:var(--celeste-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;">📅</span>
+              Martes y jueves · 17:00 a 19:00 hs
+            </li>
+            <li style="display:flex;align-items:center;gap:0.75rem;font-size:0.95rem;">
+              <span style="width:32px;height:32px;background:var(--celeste-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;">📍</span>
+              Polideportivo Municipal, Colonia
+            </li>
+            <li style="display:flex;align-items:center;gap:0.75rem;font-size:0.95rem;">
+              <span style="width:32px;height:32px;background:var(--celeste-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;">👟</span>
+              Categorías: Sub-8, Sub-10, Sub-12 y Sub-14
+            </li>
+            <li style="display:flex;align-items:center;gap:0.75rem;font-size:0.95rem;">
+              <span style="width:32px;height:32px;background:var(--celeste-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;">👨‍🏫</span>
+              Profesores titulados y con experiencia
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="form-layout">
+        <div class="form-card">
+          <h3>Inscripción online</h3>
+          <p>Completá el formulario con los datos del/la participante. Cupos limitados por categoría.</p>
+          <form data-prototype>
+            <h4 style="font-family:var(--font-display);font-size:1rem;text-transform:uppercase;margin-bottom:1rem;color:var(--gray-800);">Datos del/la participante</h4>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Nombre del niño/a" />
+              </div>
+              <div class="form-group">
+                <label for="apellido">Apellido *</label>
+                <input type="text" id="apellido" name="apellido" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nacimiento">Fecha de nacimiento *</label>
+                <input type="date" id="nacimiento" name="nacimiento" required />
+              </div>
+              <div class="form-group">
+                <label for="categoria">Categoría *</label>
+                <select id="categoria" name="categoria" required>
+                  <option value="">Seleccionar</option>
+                  <option value="sub8">Sub-8 (5-7 años)</option>
+                  <option value="sub10">Sub-10 (8-9 años)</option>
+                  <option value="sub12">Sub-12 (10-11 años)</option>
+                  <option value="sub14">Sub-14 (12-14 años)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="experiencia">Experiencia previa en futsal</label>
+              <select id="experiencia" name="experiencia">
+                <option value="ninguna">Ninguna — es su primera vez</option>
+                <option value="poca">Poca — jugó en la escuela</option>
+                <option value="media">Media — jugó en otro club</option>
+                <option value="mucha">Mucha — compite regularmente</option>
+              </select>
+            </div>
+
+            <h4 style="font-family:var(--font-display);font-size:1rem;text-transform:uppercase;margin:1.5rem 0 1rem;color:var(--gray-800);">Datos del tutor/a</h4>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="tutor">Nombre del tutor/a *</label>
+                <input type="text" id="tutor" name="tutor" required />
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono *</label>
+                <input type="tel" id="telefono" name="telefono" required placeholder="099 123 456" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required placeholder="tu@email.com" />
+            </div>
+            <div class="form-group">
+              <label for="observaciones">Observaciones médicas o alergias</label>
+              <textarea id="observaciones" name="observaciones" rows="2" placeholder="Información relevante para el cuerpo técnico..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;margin-top:0.5rem;">
+              Enviar inscripción
+            </button>
+          </form>
+        </div>
+
+        <aside class="form-sidebar">
+          <h4>Incluye la inscripción</h4>
+          <ul>
+            <li>2 entrenamientos semanales</li>
+            <li>Camiseta de escuelita</li>
+            <li>Seguro deportivo básico</li>
+            <li>Participación en torneos internos</li>
+            <li>Material de entrenamiento</li>
+          </ul>
+          <div class="price-tag">
+            <div class="price-tag__amount">$1.200</div>
+            <div class="price-tag__period">Cuota mensual referencial</div>
+          </div>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.6);margin-top:1rem;">Descuento del 15% para hijos de socios activos.</p>
+          <a href="/socios.html" class="btn btn--outline" style="width:100%;justify-content:center;margin-top:1.5rem;border-color:var(--celeste);color:var(--celeste);">
+            Hacete socio primero
+          </a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div id="app-footer"></div>
+
+</body>
+</html>
