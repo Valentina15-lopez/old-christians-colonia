@@ -2,7 +2,13 @@
 
 Prototipo de demostración para la web institucional del club **Old Christians Colonia del Sacramento**, inspirado en [nacional.uy](https://nacional.uy/).
 
-## Cómo ver el prototipo
+## URL pública (prototipo)
+
+**https://valentina15-lopez.github.io/old-christians-colonia/**
+
+Repositorio: https://github.com/Valentina15-lopez/old-christians-colonia
+
+## Cómo ver el prototipo localmente
 
 ```bash
 npm install
